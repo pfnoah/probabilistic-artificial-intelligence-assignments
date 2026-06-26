@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+
+# Course data and protected/generated artifacts
+*.npz
+*.npy
+*.pkl
+*.zip
+*.csv
+*.pt
+*.byte
+*.so
+*.pdf
+pytransform/
+checker_client.py
+Dockerfile
+runner.sh
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
